@@ -1,8 +1,8 @@
-https://hub.docker.com/_/tomcat
-https://github.com/docker-library/docs/blob/master/tomcat/README.md#supported-tags-and-respective-dockerfile-links
-https://tomcat.apache.org/whichversion.html
+- https://hub.docker.com/_/tomcat
+- https://github.com/docker-library/docs/blob/master/tomcat/README.md#supported-tags-and-respective-dockerfile-links
+- https://tomcat.apache.org/whichversion.html
 
-http://tomcat.apache.org/connectors-doc/
+- http://tomcat.apache.org/connectors-doc/
 
 ```
 % docker run -it --rm tomcat:9.0
